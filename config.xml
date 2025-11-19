@@ -1,0 +1,6 @@
+
+<widget id="com.example.fallingsnake" version="1.0.0" xmlns="http://www.w3.org/ns/widgets">
+  <name>FallingSnake</name>
+  <content src="index.html" />
+  <access origin="*" />
+</widget>

@@ -1,0 +1,8 @@
+
+{
+  "name": "falling-snake",
+  "version": "1.0.0",
+  "cordova": {
+    "platforms": ["android"]
+  }
+}
